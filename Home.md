@@ -1,2 +1,5 @@
 Welcome to the java_learning wiki!
 2017-09-12学习进展更新
+1、intellij idea 2017 安装完成
+2、sourcetree 安装完成
+3、centos linux虚拟机 安装完成
